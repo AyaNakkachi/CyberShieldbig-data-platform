@@ -1,0 +1,5 @@
+﻿action,total_events,percentage
+allow,37439,65.49
+drop,11635,20.35
+deny,8042,14.07
+reset-both,54,0.09

@@ -1,0 +1,6 @@
+=== EXPLAIN FORMATTED ===
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[action#4], functions=[count(1)], output=[action#4, total_events#242L])
+   +- Exchange hashpartitioning(action#4, 200), ENSURE_REQUIREMENTS, [plan_id=745]
+      +- HashAggregate(keys=[action#4], functions=[partial_count(1)], output=[action#4, count#247L])
+         +- FileScan parquet [action#4] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/fujitsu/Downloads/CyberShieldbig-data-platform/Data/fir..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<action:string>

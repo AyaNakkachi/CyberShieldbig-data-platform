@@ -1,0 +1,5 @@
+﻿action,total_packets,average_packets
+allow,6709481,179.2110099094527
+drop,11635,1.0
+deny,8072,1.0037304153195723
+reset-both,90,1.6666666666666667

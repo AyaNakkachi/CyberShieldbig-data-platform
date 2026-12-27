@@ -1,0 +1,5 @@
+action,total_bytes,total_packets
+allow,6362320174,6709481
+deny,732987,8072
+drop,797658,11635
+reset-both,8497,90

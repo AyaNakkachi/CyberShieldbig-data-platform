@@ -1,16 +1,16 @@
 service,action,total
 Port enregistré,reset-both,34
 Autre port connu,reset-both,1
-Autre port connu,deny,354
-Telnet,deny,346
-MSSQL,deny,61
-SMB,deny,40
-SSH,deny,81
-VNC,deny,854
-Port enregistré,deny,8600
+Autre port connu,deny,177
+Telnet,deny,327
+MSSQL,deny,48
+SMB,deny,39
+SSH,deny,51
+VNC,deny,66
+Port enregistré,deny,4796
 Port dynamique,reset-both,7
-BitTorrent,deny,96
-SMB,drop,12851
+BitTorrent,deny,54
+SMB,drop,11635
 RDP,reset-both,12
-Port dynamique,deny,4535
-RDP,deny,20
+Port dynamique,deny,2471
+RDP,deny,13

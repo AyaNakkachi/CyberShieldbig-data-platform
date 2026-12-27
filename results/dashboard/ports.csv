@@ -1,11 +1,11 @@
-port,service,total
-445,SMB,12891
-25174,Port enregistré,1087
-5900,VNC,854
-37965,Port enregistré,826
-22114,Port enregistré,767
-64147,Port dynamique,756
-50584,Port dynamique,717
-57470,Port dynamique,671
-44847,Port enregistré,626
-35440,Port enregistré,428
+port,total
+445,11674
+25174,686
+22114,490
+50584,460
+64147,396
+44847,382
+23,327
+37965,323
+57470,277
+35440,258
